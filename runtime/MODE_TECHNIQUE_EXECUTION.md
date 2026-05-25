@@ -1,0 +1,15 @@
+# Mode Technique Execution
+
+This summarizes execution behavior. Source of truth remains `modes/*.md` and `modes/TECHNIQUE_MAP.md`.
+
+| Mode | Default Artifact | Default Primary Technique | Switch Technique When | Allowed Question Types | Forbidden Question Types | Artifact Output Rule | QA Hook | Gate Condition | Next Mode Candidates |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| orientation | Thinking Profile | socratic-questioning | training gap becomes project-specific | clarification, reflection, artifact-completion | implementation prompt | create Training Focus or Current Gap only | QA Hook in `modes/orientation.md` | training focus selected | exploration, framing, critique |
+| exploration | Opportunity Map | double-diamond | user selects candidate direction or needs customer motivation | divergence, evidence, stakeholder, uncertainty | premature execution | create candidate directions and uncertainty list | QA Hook in `modes/exploration.md` | candidate directions exist | framing, critique |
+| framing | Problem Frame | requirements-elicitation | motivation, assumption, or stakeholder uncertainty dominates | clarification, evidence, assumption, stakeholder | implementation-prompt before gates | produce Problem Frame / Non-goals / Failure Conditions | QA Hook in `modes/framing.md` | problem, non-goals, success/failure criteria | shaping, harness, critique |
+| shaping | Workflow / Trigger / Tool Map | semi-structured-interview | expert judgment, incident, or context observation is needed | workflow, incident, decision, side-effect | architecture finalization before boundary | produce workflow, trigger, IO, side effects | QA Hook in `modes/shaping.md` | workflow and side effects visible | harness, framing |
+| harness | Agent Task Spec | evaluation-rubric-design | evidence, approval, or risk gap blocks execution | eval, evidence, approval, stop condition | full implementation before readiness | produce task spec only if gates allow | QA Hook in `modes/harness.md` | spec, eval, evidence, approval, stop condition | critique, improvement, context-hygiene |
+| critique | Weakness List | red-team-review | no target artifact exists or evidence gap dominates | assumption, evidence, adversarial, validation | generic negative feedback | produce test-linked weakness list | QA Hook in `modes/critique.md` | weakness tied to evidence/assumption/test | improvement, framing |
+| improvement | Failure Log | after-action-review | stale context or causal uncertainty dominates | expected-vs-actual, root cause, regression | random prompt tweaking | produce failure log and regression case | QA Hook in `modes/improvement.md` | root cause and next-run constraint exist | harness, context-hygiene |
+| context-hygiene | Context Cleanup Notes | context-hygiene | source authority or evidence dominates | keep/discard/source/rule status | keeping all context active | produce cleanup notes and context pack | QA Hook in `modes/context-hygiene.md` | active/deprecated split exists | improvement, harness, framing |
+

@@ -1,0 +1,10 @@
+{
+  "name": "discovery-playbook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:bundle": "node scripts/build-skill-bundle.mjs",
+    "test": "node scripts/validate-playbook.mjs && node scripts/validate-source-readiness.mjs && node scripts/validate-modes.mjs && node scripts/validate-router.mjs && node scripts/validate-seeds.mjs && node scripts/validate-evals.mjs && node scripts/validate-mode-router-readiness.mjs && node scripts/validate-technique-layer.mjs && node scripts/validate-technique-mode-map.mjs && node scripts/validate-technique-evals.mjs && node scripts/validate-source-grounding.mjs && node scripts/validate-agent-runtime-grounding.mjs && node scripts/validate-cross-layer-artifacts.mjs && node scripts/validate-router-enums.mjs && node scripts/validate-eval-blockers.mjs && node scripts/validate-template-coverage.mjs && node scripts/validate-qa-layer.mjs && node scripts/validate-runtime-integration.mjs && node scripts/validate-agent-entrypoints.mjs && node scripts/validate-packaging-readiness.mjs && node scripts/validate-target-profiles.mjs && node scripts/validate-origin-intent-examples.mjs && node scripts/validate-emerging-capability-scenarios.mjs && node scripts/validate-emerging-capability-artifacts.mjs && node scripts/validate-reflection-before-artifact.mjs && node scripts/validate-mode-hardening.mjs && node scripts/validate-target-runbooks.mjs && node scripts/validate-behavioral-readiness-docs.mjs && node scripts/validate-review-tiers.mjs"
+  }
+}

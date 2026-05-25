@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output (installable skill bundle — regenerate with `npm run build:bundle`)
+dist/
+
+# Local agent / session scratch (intent-preservation, not for publication)
+.claude/
+
+# OS / editor cruft
+.DS_Store
+*.log
+npm-debug.log*
+Thumbs.db
